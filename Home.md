@@ -1,1 +1,1 @@
-Welcome to the BorsaDeTreball wiki!
+# [Django en Producció](https://github.com/AWS2/BorsaDeTreball/wiki/Django-en-Producci%C3%B3)
