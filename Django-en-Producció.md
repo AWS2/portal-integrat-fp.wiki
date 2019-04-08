@@ -10,6 +10,10 @@ I ficarem la seguent linea al final del fitxer
 
 > STATIC_ROOT = os.path.join(BASE_DIR, "static/")
 
+aprofitarem, i també cambiarem la linea de "ALLOWED_HOSTS", i ficarem el nostre domini, per exemple:
+
+> ALLOWED_HOSTS = ['borsapp.cf']
+
 Despres de fer aixo, utilitzarem la seguent comanda per crear una carpeta on estigui tot el contingut que es farà public
 
 > python3 manage.py collectstatic
