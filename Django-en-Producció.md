@@ -2,7 +2,9 @@ Per ficar Django a producció, primer, seguirme els passos que hi ha al (fins cr
 
 Despres de crear el superusuari, anirem a la nostra carpeta del projecte (BorsaDeTreball), y canviarem el fitxer de settings.py
 
-> (env)$ nano BorsaDeTreball/BorsaDeTreball/settings.py
+> (env)$ cd BorsaDeTreball
+
+> (env)$ nano BorsaDeTreball/settings.py
 
 I ficarem la seguent linea al final del fitxer
 
