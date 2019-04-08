@@ -33,3 +33,11 @@ Una vegada tenim la carpeta static, anirem al fitxer de configuració de apache,
        WSGIScriptAlias / /home/ubuntu/BorsaDeTreball/BorsaDeTreball/wsgi.py
 
 ***
+
+Una vegada tenim tot aixo configurat, donarem els permisos necessaris, i posarem que apache sigui l'owner del fitxer sqlite i la nostra carpeta
+
+> chmod 664 BorsaDeTreball/db.sqlite3
+> sudo chown www-data BorsaDeTreball/db.sqlite3
+> sudo chown www-data BorsaDeTreball
+
+una vegada fet això, reiniciarem l'apache i podrem veure que tenim Django pujat
