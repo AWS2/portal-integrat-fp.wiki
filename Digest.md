@@ -29,6 +29,7 @@ EMAIL_USE_TLS = <True>
 EMAIL_USE_SSL = <False>
 
 ***
+
 Ara mateix el nostre projecte ja te les dades per poder enviar correus, ara el que farem sera el mètode per crear aquest correu i enviarlo.
 
 Per això hem de crear la carpeta "management" i a dins d'aquesta la carpeta "commands", una vegada tenim la estructura feta, crearem un nou arxiu amb el nom de que li volem donar a la comanda.
