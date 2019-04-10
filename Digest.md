@@ -17,10 +17,15 @@ Per el nostre cas tindrem que posar la següent informació:
 ***
 
 EMAIL_HOST = <smtp.gmail.com>
+
 EMAIL_PORT = <el_port_que_volem_utilitzar_per_enviar_el_correus>
+
 EMAIL_HOST_USER = <el_correu_que_hem_creat_prèviament>
+
 EMAIL_HOST_PASSWORD = <la_password_del_correu_que_hem_creat>
+
 EMAIL_USE_TLS = <True>
+
 EMAIL_USE_SSL = <False>
 
 ***
