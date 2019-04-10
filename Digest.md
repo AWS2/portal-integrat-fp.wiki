@@ -1,7 +1,9 @@
 Per fer l'apartat de Digest (Envia correus de manera periódica) haurem de fer:
 
 > Configura el correu y configuració del projecte de django per a correus
+
 > Una comanda de django
+
 > Una tasca de crontab
 
 Primer de tot farem registrarem un nou correu electrònic a Gmail(en cas de no voler utilitzar el personal).
